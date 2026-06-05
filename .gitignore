@@ -1,0 +1,6 @@
+/target
+CONTEXT.md
+PROMPT_ENGINEER_HANDOFF.md
+*.db
+*.sqlite
+~/.agentwatch/
