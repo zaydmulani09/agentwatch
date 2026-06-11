@@ -296,3 +296,4 @@ mod tests {
         assert_eq!(body["version"], "0.1.0");
     }
 }
+
