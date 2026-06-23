@@ -570,3 +570,4 @@ mod tests {
         assert_eq!(state.daily_totals.len(), 2);
     }
 }
+
