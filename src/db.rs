@@ -356,3 +356,4 @@ mod tests {
         assert!(totals.is_empty());
     }
 }
+
