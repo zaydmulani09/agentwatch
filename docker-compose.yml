@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  agentwatch:
+    build: .
+    ports:
+      - "7878:7878"
+    volumes:
+      - agentwatch-data:/root/.agentwatch
+    restart: unless-stopped
+volumes:
+  agentwatch-data:
