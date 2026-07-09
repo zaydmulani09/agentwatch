@@ -217,3 +217,4 @@ mod tests {
         assert!(parse_gemini_response(garbage).is_none());
     }
 }
+
